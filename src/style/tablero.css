@@ -1,37 +1,79 @@
 .tablero {
   color: #ffffff;
-  padding: 0.3em;
-  margin: 0.1em;
 }
 
-.cabecera__tablero{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.tablero__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding:1em 0;
 }
 
-.tablero-cont {
+.tablero__title {
+}
+
+.tablero__total {
+  font-size: 1.3em;
+  background-color: #303030;
+  padding: .3em;
+  border-radius: 5px;
+}
+
+.tablero__content {
   display: flex;
   justify-content: space-around;
 }
-
-.tablero__categorias {
- display: grid;
- grid-template-columns: repeat(3, 1fr);
+.tablero__categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   width: 100%;
-  padding: 0.4em;
-  color: #ffffff;
   gap: 0.5em;
-
 }
 
-.categoria__id {
-  color: #ffffff;
-  background-color: #ffffff21;
-  padding: 2em;
-  font-size: 1.3em;
+.tablero__category {
+  background-color: #242424;
+  padding: .5em;
   border-radius: 8px;
   font-weight: 600;
   width: 100%;
-  text-align: center;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+}
+
+.tablero__category-title {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: .2em;
+font-size: 1.2em;
+}
+
+.tablero__category-percentage{
+  padding: .3em .9em;
+  border-radius: 5px;
+  font-weight: 100;
+  border: 1px solid #6e6e6e;
+  font-size: .6em;
+  color: #ffffff;
+}
+.tablero__category-icon {
+}
+
+.tablero__category-name {
+}
+
+.tablero__category-amount {
+  font-size: 1.6em;
+}
+
+.tablero__history {
+}
+
+.tablero__history-title {
+}
+
+.tablero__history-content {
 }
